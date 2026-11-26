@@ -11,8 +11,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_2BCos_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191421,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_BaseBody_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191422,
@@ -41,8 +39,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_BikiniB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191423,
@@ -56,8 +53,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_BikiniW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191424,
@@ -71,8 +67,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_BunnyB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191425,
@@ -86,8 +81,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_BunnyW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191426,
@@ -101,8 +95,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_CowSwimsuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191427,
@@ -116,8 +109,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_Tracksuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191428,
@@ -131,8 +123,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "法杖.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191429,
@@ -146,8 +137,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "薇斯纳 R18 V1.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191430,
@@ -161,8 +151,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "魔法剑1.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191431,
@@ -176,8 +165,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "魔法剑2.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191432,
@@ -191,8 +179,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "薇蒂雅 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191433,
@@ -206,8 +193,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_BunnyB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191434,
@@ -221,8 +207,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_BunnyW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191435,
@@ -236,8 +221,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_CowSwimsuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191436,
@@ -251,8 +235,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_MicroBikini_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191437,
@@ -266,8 +249,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_Uniform_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191438,
@@ -281,8 +263,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_2BCos_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191439,
@@ -296,8 +277,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_BikiniB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191440,
@@ -311,8 +291,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_BikiniW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191441,
@@ -326,8 +305,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_RaceSwimsuitB_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191442,
@@ -341,8 +319,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_RaceSwimsuitW_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191443,
@@ -356,8 +333,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_TifaCos_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191444,
@@ -371,8 +347,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Rio_Tracksuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 191445,
@@ -386,7 +361,6 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "w1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  }
 ]
