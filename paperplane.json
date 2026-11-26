@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "菲比-白魔女 ver 1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190314,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Tifa_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190315,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "薇塔R18Ver1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190316,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "武器.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190317,
@@ -71,8 +67,7 @@
   "directory": "chars/char41",
   "image": "Covers/char41.png",
   "pmx": "西格莉卡 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190318,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "西琳R18Ver1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190319,
@@ -101,8 +95,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Rio_BaseBody_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190320,
@@ -116,8 +109,7 @@
   "directory": "chars/char71",
   "image": "Covers/char71.png",
   "pmx": "ZANI.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  },
  {
   "id": 190321,
@@ -131,7 +123,6 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "w1.0 灯罩掉落.pmx",
-  "base": "https://carlutic.github.io/paperplane_30/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_30/"
  }
 ]
